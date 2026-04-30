@@ -1,5 +1,5 @@
 # Hi there, I'm Malu 👋
-🔹 AI/ML Enthusiast | 📡 IoT Developer | 🎯 Electronics and Communication Engineering Graduate 
+🔹 AI/ML Enthusiast | 📡 IoT Developer | 🎯 Electronics and Communication Engineering Graduate | NIT Warangal
 
 ## 🚀 About Me  
 💡 Passionate about **AI, Machine Learning, and IoT-based solutions**.  
